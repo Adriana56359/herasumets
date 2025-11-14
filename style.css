@@ -1,0 +1,140 @@
+html { scroll-behavior: smooth; }
+
+    body {
+      font-family: sans-serif;
+      background-color: wheat;  
+      color: #222;
+      margin: 0;
+      line-height: 1.6;
+    }
+
+    h1, h2, h3 { margin: 8px 0; text-align: center; }
+
+ 
+    header { padding: 10px 0; }
+    header h1 img {
+      width: 180px;
+      height: 100px;
+      object-fit: cover;
+      border-radius: 15px;
+      vertical-align: middle;
+    }
+
+    nav {
+      background: linear-gradient(135deg, #0077ff, #00c6ff);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 20px;
+      padding: 12px 16px;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.15);
+      border-radius: 0 0 20px 20px;
+      position: sticky;  
+      top: 0;
+      z-index: 100;
+    }
+
+    nav a {
+      text-decoration: none;            
+      background-color: lightseagreen; 
+      color: #fff;
+      padding: 6px 12px;
+      border-radius: 15px;
+      font-weight: 600;
+      border: 2px solid transparent;
+      transition: transform .2s ease, border-color .2s ease;
+    }
+    nav a:hover, nav a:focus {
+      transform: translateY(-2px);
+      border-color: #004a99;
+      outline: none;
+    }
+
+    main { padding: 16px; }
+    section { margin: 24px auto; max-width: 1100px; scroll-margin-top: 120px; }
+
+
+    .about {
+      background-color: aliceblue; 
+      border-radius: 15px;
+      padding: 16px;
+    }
+    .about p { margin: 8px 0; }
+
+    
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 16px;
+    }
+
+   
+    .bob {
+      background-color: aliceblue;           
+      border-radius: 15px;
+      box-shadow: 0 6px 16px rgba(0,0,0,0.1); 
+      text-align: center;
+      padding: 12px;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+      font-family: "Poppins", sans-serif;   
+    }
+    .bob:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 10px 24px rgba(0,0,0,0.15);
+    }
+
+    .bob h3 {
+      font-size: 1.1rem;
+      color: #333;
+      margin: 6px 0 8px;
+    }
+
+    .bob img {
+      width: 100%;
+      height: 160px;
+      object-fit: cover;
+      border-radius: 12px;
+      margin-bottom: 10px;
+      transition: transform 0.35s ease;       
+    }
+    .bob:hover img {
+      transform: scale(1.05);
+    }
+
+    .price {
+      font-size: 1.05rem;
+      font-weight: 700;
+      color: blue;              
+      background: pink;         
+      padding: 6px 12px;
+      border-radius: 12px;
+      display: inline-block;
+    }
+
+    /* Контакти + футер */
+    .contact {
+      background-color: aliceblue; 
+      border-radius: 15px;
+      padding: 16px;
+      text-align: center;
+    }
+    .contact img {
+      width: 105px;
+      height: 57px;
+      object-fit: cover;
+      border-radius: 12px;
+    }
+
+    footer {
+      background-color: aliceblue; 
+      border-radius: 15px;
+      padding: 16px;
+      text-align: center;
+    }
+    footer img {
+      width: 105px;
+      height: 57px;
+      object-fit: cover;
+      border-radius: 12px;
+    }
+ 
